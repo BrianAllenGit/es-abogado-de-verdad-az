@@ -1,0 +1,26 @@
+# ¿Es abogado de verdad? · Arizona (Is this person really a lawyer?)
+
+> A free, ad-free, zero-tracking one-page tool in Spanish and English for people in Arizona who were offered immigration paperwork help for a fee. It explains that a "notario" (notary public) is not authorized to give immigration legal services, gives three questions to ask (ours, not an official list), links to the State Bar of Arizona lawyer directory and the EOIR rosters and discipline list, and points to free or low-cost legal help and to places to report. It gives general information, not legal advice, and never says a person is safe. Checked on 2026-11-29.
+
+## What it is
+- Rule, quoted from USCIS Common Scams (ES and EN): "A notario público is not authorized to provide you with any legal services related to immigration." Per USCIS, only an attorney or an accredited representative working for a DOJ recognized organization can.
+- EOIR FAQ quote: "attorneys are authorized to appear before DHS and EOIR without DOJ Recognition or Accreditation."
+- USCIS red flags: paying for free forms, signing a blank form, Western Union, MoneyGram, PayPal, Venmo or gift cards, guarantees of faster results.
+- Lookups: State Bar of Arizona Find a Lawyer; EOIR roster reports (page says updated April 28, 2025); EOIR currently disciplined practitioners.
+- Help and reporting: USCIS Find Legal Services, EOIR pro bono providers list, Arizona AG consumer complaint, USCIS Report Immigration Scams, ReportFraud.ftc.gov.
+
+## Key links
+- Page: https://brianallengit.github.io/es-abogado-de-verdad-az/
+- English view: https://brianallengit.github.io/es-abogado-de-verdad-az/?lang=en
+
+## Sources
+- https://www.uscis.gov/avoid-scams/common-scams
+- https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams/find-legal-services
+- https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams/report-immigration-scams
+- https://www.justice.gov/eoir/recognition-and-accreditation-program-frequently-asked-questions
+- https://www.justice.gov/eoir/recognition-accreditation-roster-reports
+- https://www.justice.gov/eoir/list-of-currently-disciplined-practitioners
+- https://www.justice.gov/eoir/list-pro-bono-legal-service-providers-map
+- https://www.azbar.org/FindALawyer
+- https://www.azag.gov/complaints/consumer
+- https://reportfraud.ftc.gov/
