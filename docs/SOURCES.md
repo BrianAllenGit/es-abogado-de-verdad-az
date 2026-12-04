@@ -15,7 +15,7 @@ uscis.gov returns 403 to curl (bot block), so USCIS pages were opened with a fet
 | AZ AG consumer complaint, online form in English and Spanish | https://www.azag.gov/complaints/consumer, https://consumer-complaint.azag.gov/publiccomplaint/begin.aspx (and ?lang=es) | curl 200, links found on the AG page |
 | USCIS report scams page | https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams/report-immigration-scams (ES: reporte-estafas-de-inmigracion) | fetch tool |
 | ReportFraud.ftc.gov | https://reportfraud.ftc.gov/ | curl 200 |
-| Sister sites renueva-daca-az, ser-querido-detenido-az, conoce-tus-derechos-az | brianallengit.github.io/<slug>/ | curl 200 |
+| Sister sites renueva-daca-az, ser-querido-detenido-az, conoce-tus-derechos-az | camino.earth/<slug>/ | curl 200 |
 
 Dropped on purpose:
 - EOIR "hotline 1-800-898-7180" from the brief: not on the EOIR legal-representation page or the FAQ (it is a case-status line, not a legal help line). No phone number is on this page.

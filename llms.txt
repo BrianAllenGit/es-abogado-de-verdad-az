@@ -10,8 +10,8 @@
 - Help and reporting: USCIS Find Legal Services, EOIR pro bono providers list, Arizona AG consumer complaint, USCIS Report Immigration Scams, ReportFraud.ftc.gov.
 
 ## Key links
-- Page: https://brianallengit.github.io/es-abogado-de-verdad-az/
-- English view: https://brianallengit.github.io/es-abogado-de-verdad-az/?lang=en
+- Page: https://camino.earth/es-abogado-de-verdad-az/
+- English view: https://camino.earth/es-abogado-de-verdad-az/?lang=en
 
 ## Sources
 - https://www.uscis.gov/avoid-scams/common-scams
